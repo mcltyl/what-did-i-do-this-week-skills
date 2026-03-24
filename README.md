@@ -25,17 +25,17 @@ Works with Claude Code, Codex CLI, OpenClaw, and any Agent Skills-compatible too
 
 ### npx skills
 ```bash
-npx skills add git@github.com:mcltyl/what-did-i-do-this-week.git
+npx skills add git@github.com:mcltyl/what-did-i-do-this-week-skills.git
 ```
 
 ### Claude Code / Codex CLI
 ```bash
-git clone https://github.com/mcltyl/what-did-i-do-this-week.git ~/.claude/skills/what-did-i-do-this-week
+git clone https://github.com/mcltyl/what-did-i-do-this-week-skills.git ~/.claude/skills/what-did-i-do-this-week
 ```
 
 ### OpenClaw
 ```bash
-git clone https://github.com/mcltyl/what-did-i-do-this-week.git ~/.openclaw/skills/what-did-i-do-this-week
+git clone https://github.com/mcltyl/what-did-i-do-this-week-skills.git ~/.openclaw/skills/what-did-i-do-this-week
 ```
 
 ---
